@@ -1,0 +1,116 @@
+{
+  "config": {
+    "headers": [
+      {
+        "source": "/(.*)",
+        "headers": [
+          {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+          }
+        ]
+      }
+    ],
+    "cleanUrls": false
+  },
+  "domains": [
+    {
+      "name": "www.irvingcardetailing.us",
+      "apexName": "irvingcardetailing.us",
+      "redirect": "irvingcardetailing.us",
+      "redirectStatusCode": 308,
+      "verified": true
+    },
+    {
+      "name": "irvingcardetailing.us",
+      "apexName": "irvingcardetailing.us",
+      "redirect": null,
+      "redirectStatusCode": null,
+      "verified": true
+    }
+  ],
+  "files": [
+    "/404.html",
+    "/7c1e5a9d3b2f4086a1d9c3e5b7f20846.txt",
+    "/about/index.html",
+    "/assets/apple-touch-icon.png",
+    "/assets/exterior.jpg",
+    "/assets/favicon.svg",
+    "/assets/g-aston.jpg",
+    "/assets/g-cullinan.jpg",
+    "/assets/g-ferrari-blue.jpg",
+    "/assets/g-ferrari-dark.jpg",
+    "/assets/g-lambo.jpg",
+    "/assets/g-maybach.jpg",
+    "/assets/g-mclaren.jpg",
+    "/assets/g-rolls.jpg",
+    "/assets/g-spectre.jpg",
+    "/assets/headlights.jpg",
+    "/assets/hero.jpg",
+    "/assets/interior.jpg",
+    "/assets/logo.svg",
+    "/assets/wash.jpg",
+    "/blog/basic-or-premium-interior-detail/index.html",
+    "/blog/how-often-to-detail-your-car-in-dallas-fort-worth/index.html",
+    "/blog/how-to-prepare-for-a-mobile-detail/index.html",
+    "/blog/index.html",
+    "/blog/when-headlight-polishing-works/index.html",
+    "/contact/index.html",
+    "/faq/index.html",
+    "/gallery/index.html",
+    "/index.html",
+    "/llms.txt",
+    "/locations/coppell-tx/exterior-car-detailing-coppell/index.html",
+    "/locations/coppell-tx/headlight-restoration-coppell/index.html",
+    "/locations/coppell-tx/index.html",
+    "/locations/coppell-tx/interior-car-detailing-coppell/index.html",
+    "/locations/coppell-tx/mobile-car-wash-coppell/index.html",
+    "/locations/dallas-tx/exterior-car-detailing-dallas/index.html",
+    "/locations/dallas-tx/headlight-restoration-dallas/index.html",
+    "/locations/dallas-tx/index.html",
+    "/locations/dallas-tx/interior-car-detailing-dallas/index.html",
+    "/locations/dallas-tx/mobile-car-wash-dallas/index.html",
+    "/locations/grand-prairie-tx/exterior-car-detailing-grand-prairie/index.html",
+    "/locations/grand-prairie-tx/headlight-restoration-grand-prairie/index.html",
+    "/locations/grand-prairie-tx/index.html",
+    "/locations/grand-prairie-tx/interior-car-detailing-grand-prairie/index.html",
+    "/locations/grand-prairie-tx/mobile-car-wash-grand-prairie/index.html",
+    "/locations/index.html",
+    "/locations/irving-tx/exterior-car-detailing-irving/index.html",
+    "/locations/irving-tx/headlight-restoration-irving/index.html",
+    "/locations/irving-tx/index.html",
+    "/locations/irving-tx/interior-car-detailing-irving/index.html",
+    "/locations/irving-tx/mobile-car-wash-irving/index.html",
+    "/privacy-policy/index.html",
+    "/reviews/index.html",
+    "/robots.txt",
+    "/services/exterior-car-detailing/index.html",
+    "/services/headlight-restoration/index.html",
+    "/services/index.html",
+    "/services/interior-car-detailing/index.html",
+    "/services/mobile-car-wash/index.html",
+    "/site.webmanifest",
+    "/sitemap.xml",
+    "/styles.css"
+  ]
+}
