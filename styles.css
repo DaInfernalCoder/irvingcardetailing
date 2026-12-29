@@ -119,3 +119,6 @@ p{margin:0 0 1.05em}a{color:var(--ink2)}img{max-width:100%;height:auto;display:b
 @media(max-width:900px){.hero{min-height:560px}.hero::before{background:linear-gradient(180deg,rgba(11,42,51,.55),rgba(11,42,51,.92))}.areas{grid-template-columns:1fr 1fr}.photo-strip{grid-template-columns:1fr 1fr}.photo-strip img:first-child{grid-column:1/-1}.ledger li{grid-template-columns:3rem 1fr}.ledger .go{grid-column:2}}
 @media(max-width:600px){.areas{grid-template-columns:1fr}.sticky{background:var(--paper)}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* add-on price list */
+.addons-menu{max-width:760px;margin:34px auto 0}.addons-menu h3{margin:0 0 6px}.addons-menu ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));column-gap:32px}.addons-menu li{display:flex;justify-content:space-between;gap:16px;margin:0;padding:10px 0;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent)}.addons-menu li::before{content:none}.addons-menu b{white-space:nowrap}.addons-menu p{font-size:.9em;opacity:.8;margin:12px 0 0}
